@@ -1,6 +1,5 @@
-package dev.fbaldhagen.slant.ui.theme
+package dev.fbaldhagen.slant.presentation.theme
 
-import android.app.Activity
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme

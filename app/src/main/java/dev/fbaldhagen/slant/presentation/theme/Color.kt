@@ -1,4 +1,4 @@
-package dev.fbaldhagen.slant.ui.theme
+package dev.fbaldhagen.slant.presentation.theme
 
 import androidx.compose.ui.graphics.Color
 
