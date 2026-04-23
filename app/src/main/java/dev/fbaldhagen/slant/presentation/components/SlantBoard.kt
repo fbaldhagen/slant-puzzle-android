@@ -40,7 +40,7 @@ fun SlantBoard(
         contentAlignment = Alignment.Center
     ) {
         val maxWidthPx = with(density) { maxWidth.toPx() }
-        val padding = with(density) { 24.dp.toPx() }
+        val padding = with(density) { 4.dp.toPx() }
         val availableSize = maxWidthPx - (padding * 2)
         // Cell size based on grid plus room for clue labels at edges
         val clueOffset = availableSize * 0.06f
